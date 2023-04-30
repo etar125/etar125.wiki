@@ -24,5 +24,15 @@ HP = HP базы<br>
 ![ourspy](https://user-images.githubusercontent.com/116297277/235353109-35859d01-4793-40e9-ae88-92a377aedae6.png)
 ![oursoldier](https://user-images.githubusercontent.com/116297277/235353107-3a4d2c67-7e68-4452-a0ca-666694aa1304.png)
 ![ourveteran](https://user-images.githubusercontent.com/116297277/235353115-3a7e22fe-b466-47ee-a0dc-9731603a1ef0.png)
-![exodosfloor](https://user-images.githubusercontent.com/116297277/235353129-40e6cdd9-be5d-4faf-b3ce-f15dbf408f14.jpg)
+![exodosfloor](https://user-images.githubusercontent.com/116297277/235353129-40e6cdd9-be5d-4faf-b3ce-f15dbf408f14.jpg)<br>
+Немного подумал, и вот вам постройки:
+Штаб - основная постройка, без неё - поражение.
+Шахта - источник металла.
+Электростанция - источник энергии.
+Казарма - источник солдат.
+Дом - источник жителей.
+Для создания ЛЮБОГО солдата требуется 1 житель.
+Макс население - 100(как и в лямбде)
+В первых версиях никаких нападений не будет. Да и других "городов" тоже. Наверное. А всё из-за того, что надо думать как сделать... А нет. Не надо. Но всё равно, нападений не будет.
 
+[ Add a custom f](https://github.com/etar125/etar125/wiki/_new?wiki%5Bname%5D=_Footer)
